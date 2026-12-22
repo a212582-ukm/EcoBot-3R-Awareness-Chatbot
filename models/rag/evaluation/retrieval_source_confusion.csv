@@ -1,0 +1,9 @@
+﻿Expected source,01_Reduce_Waste_Reduction_Knowledge.txt,02_Reuse_Knowledge.txt,03_Recycle_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,05_Material_Identification_Knowledge.txt,06_Waste_Separation_Knowledge.txt,07_Composting_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt
+01_Reduce_Waste_Reduction_Knowledge.txt,25,5,0,8,0,4,0,8
+02_Reuse_Knowledge.txt,0,42,2,2,1,2,0,1
+03_Recycle_Knowledge.txt,0,1,31,0,3,15,0,0
+04_Waste_Disposal_Knowledge.txt,0,2,4,36,0,7,1,0
+05_Material_Identification_Knowledge.txt,0,1,4,0,39,2,3,1
+06_Waste_Separation_Knowledge.txt,0,0,10,4,0,33,0,3
+07_Composting_Knowledge.txt,1,0,0,0,0,0,49,0
+08_Environmental_Awareness_Knowledge.txt,0,1,1,1,0,0,0,47

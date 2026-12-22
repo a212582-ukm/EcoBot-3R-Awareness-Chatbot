@@ -1,0 +1,682 @@
+[
+  {
+    "id": "Q01",
+    "category": "Reduce",
+    "question_type": "Fact",
+    "question": "How does a reusable shopping bag help reduce waste?",
+    "options": {
+      "A": "It makes groceries lighter",
+      "B": "It replaces bags you would use once",
+      "C": "It makes groceries last longer",
+      "D": "It keeps all packaging clean"
+    },
+    "hint": "Think about how many bags you need for several trips.",
+    "correct_option": "B",
+    "correct_answer": "It replaces bags you would use once",
+    "knowledge_base_file": "01_Reduce_Waste_Reduction_Knowledge.txt",
+    "knowledge_base_section": "3. Reduce Packaging and Single-Use Plastics"
+  },
+  {
+    "id": "Q02",
+    "category": "Reduce",
+    "question_type": "Fact",
+    "question": "Why use both sides of a sheet of paper when printing?",
+    "options": {
+      "A": "It uses fewer sheets",
+      "B": "It makes the paper thicker",
+      "C": "It makes the ink dry faster",
+      "D": "It keeps the paper cleaner"
+    },
+    "hint": "Count how many pages fit on one sheet.",
+    "correct_option": "A",
+    "correct_answer": "It uses fewer sheets",
+    "knowledge_base_file": "01_Reduce_Waste_Reduction_Knowledge.txt",
+    "knowledge_base_section": "4. Reduce Paper Consumption"
+  },
+  {
+    "id": "Q03",
+    "category": "Reduce",
+    "question_type": "Fact",
+    "question": "Which habit helps stop food from being forgotten in the cupboard?",
+    "options": {
+      "A": "Open every pack at once",
+      "B": "Put older food behind new food",
+      "C": "Use the newest food first",
+      "D": "Use older food first while it is still safe to eat"
+    },
+    "hint": "Think about which food has been there longer.",
+    "correct_option": "D",
+    "correct_answer": "Use older food first while it is still safe to eat",
+    "knowledge_base_file": "01_Reduce_Waste_Reduction_Knowledge.txt",
+    "knowledge_base_section": "2. Food Waste Reduction"
+  },
+  {
+    "id": "Q04",
+    "category": "Reduce",
+    "question_type": "Fact",
+    "question": "How can a shopping list help prevent food waste?",
+    "options": {
+      "A": "It keeps food cold",
+      "B": "It makes large packs last longer",
+      "C": "It makes every item easier to recycle",
+      "D": "It helps you buy what you need"
+    },
+    "hint": "Think about what you decide before going to the shop.",
+    "correct_option": "D",
+    "correct_answer": "It helps you buy what you need",
+    "knowledge_base_file": "01_Reduce_Waste_Reduction_Knowledge.txt",
+    "knowledge_base_section": "2. Food Waste Reduction"
+  },
+  {
+    "id": "Q05",
+    "category": "Reduce",
+    "question_type": "Scenario",
+    "question": "You need a tool for one small job. What could you do to avoid buying one?",
+    "options": {
+      "A": "Borrow the tool",
+      "B": "Buy a spare as well",
+      "C": "Buy a full set",
+      "D": "Buy a new one each time"
+    },
+    "hint": "You only need to use it briefly.",
+    "correct_option": "A",
+    "correct_answer": "Borrow the tool",
+    "knowledge_base_file": "01_Reduce_Waste_Reduction_Knowledge.txt",
+    "knowledge_base_section": "5. Reduce Waste Through Purchasing Decisions"
+  },
+  {
+    "id": "Q06",
+    "category": "Reuse",
+    "question_type": "Fact",
+    "question": "Which action is an example of reuse?",
+    "options": {
+      "A": "Turning glass into new glass",
+      "B": "Turning food scraps into compost",
+      "C": "Using a clean jar to store pencils",
+      "D": "Buying fewer jars in the first place"
+    },
+    "hint": "Look for the item that stays intact and gets used again.",
+    "correct_option": "C",
+    "correct_answer": "Using a clean jar to store pencils",
+    "knowledge_base_file": "02_Reuse_Knowledge.txt",
+    "knowledge_base_section": "12. UPCYCLING AND CREATIVE REPURPOSING"
+  },
+  {
+    "id": "Q07",
+    "category": "Reuse",
+    "question_type": "Fact",
+    "question": "How does repairing a loose button help reduce clothing waste?",
+    "options": {
+      "A": "It changes the fabric",
+      "B": "It lets you keep wearing the shirt",
+      "C": "It makes the shirt easier to sort by colour",
+      "D": "It turns the shirt into raw material"
+    },
+    "hint": "Think about whether the rest of the shirt still works.",
+    "correct_option": "B",
+    "correct_answer": "It lets you keep wearing the shirt",
+    "knowledge_base_file": "02_Reuse_Knowledge.txt",
+    "knowledge_base_section": "7. REPAIRING AND MAINTAINING ITEMS"
+  },
+  {
+    "id": "Q08",
+    "category": "Reuse",
+    "question_type": "Fact",
+    "question": "What happens to a usable book at a book swap?",
+    "options": {
+      "A": "It is shredded into paper fibres",
+      "B": "Its cover is replaced",
+      "C": "Everyone buys a new copy",
+      "D": "Another person can read the same copy"
+    },
+    "hint": "The book is passed from one reader to another.",
+    "correct_option": "D",
+    "correct_answer": "Another person can read the same copy",
+    "knowledge_base_file": "02_Reuse_Knowledge.txt",
+    "knowledge_base_section": "8. DONATING, SELLING, SWAPPING AND GIVING ITEMS AWAY"
+  },
+  {
+    "id": "Q09",
+    "category": "Reuse",
+    "question_type": "Fact",
+    "question": "What makes a used cardboard box suitable for packing another parcel?",
+    "options": {
+      "A": "It is clean and strong enough",
+      "B": "It still has its old address label",
+      "C": "It is wet and soft",
+      "D": "It has a hole in the bottom"
+    },
+    "hint": "Think about whether it can protect what’s inside.",
+    "correct_option": "A",
+    "correct_answer": "It is clean and strong enough",
+    "knowledge_base_file": "02_Reuse_Knowledge.txt",
+    "knowledge_base_section": "11. REUSING PACKAGING AND CONTAINERS"
+  },
+  {
+    "id": "Q10",
+    "category": "Reuse",
+    "question_type": "Scenario",
+    "question": "A clean T-shirt is too small to wear. How could you give it a new use at home?",
+    "options": {
+      "A": "Put it in the glass bin",
+      "B": "Send it away for material processing",
+      "C": "Turn it into a cleaning cloth",
+      "D": "Buy a larger shirt and throw this one away"
+    },
+    "hint": "The fabric can still do a different job.",
+    "correct_option": "C",
+    "correct_answer": "Turn it into a cleaning cloth",
+    "knowledge_base_file": "02_Reuse_Knowledge.txt",
+    "knowledge_base_section": "12. UPCYCLING AND CREATIVE REPURPOSING"
+  },
+  {
+    "id": "Q11",
+    "category": "Recycle",
+    "question_type": "Fact",
+    "question": "Which action is an example of recycling paper?",
+    "options": {
+      "A": "Writing on the blank side",
+      "B": "Lending a notebook",
+      "C": "Keeping old paper for notes",
+      "D": "Turning old paper into new paper"
+    },
+    "hint": "Look for the action that makes a new material.",
+    "correct_option": "D",
+    "correct_answer": "Turning old paper into new paper",
+    "knowledge_base_file": "03_Recycle_Knowledge.txt",
+    "knowledge_base_section": "1. WHAT DOES RECYCLE MEAN?"
+  },
+  {
+    "id": "Q12",
+    "category": "Recycle",
+    "question_type": "Fact",
+    "question": "Why do recycling centres sort materials such as paper and metal?",
+    "options": {
+      "A": "So each material can be processed the right way",
+      "B": "So the items can be sorted by price",
+      "C": "So every item can be processed in the same way",
+      "D": "So they can add food scraps to the batch"
+    },
+    "hint": "Different materials go through different processes.",
+    "correct_option": "A",
+    "correct_answer": "So each material can be processed the right way",
+    "knowledge_base_file": "03_Recycle_Knowledge.txt",
+    "knowledge_base_section": "1. WHAT DOES RECYCLE MEAN?"
+  },
+  {
+    "id": "Q13",
+    "category": "Recycle",
+    "question_type": "Fact",
+    "question": "How should paper be kept before it goes for recycling?",
+    "options": {
+      "A": "Wet and folded",
+      "B": "Clean and dry",
+      "C": "Mixed with food scraps",
+      "D": "Soaked in water"
+    },
+    "hint": "Think about what would keep the paper in good condition.",
+    "correct_option": "B",
+    "correct_answer": "Clean and dry",
+    "knowledge_base_file": "03_Recycle_Knowledge.txt",
+    "knowledge_base_section": "3.1 PAPER AND CARDBOARD"
+  },
+  {
+    "id": "Q14",
+    "category": "Recycle",
+    "question_type": "Fact",
+    "question": "What should you check to find out if a plastic item can go in your local recycling bin?",
+    "options": {
+      "A": "The colour of the item",
+      "B": "The price of the item",
+      "C": "Your local programme’s list of accepted items",
+      "D": "The size of the item alone"
+    },
+    "hint": "Collection rules can vary by place.",
+    "correct_option": "C",
+    "correct_answer": "Your local programme’s list of accepted items",
+    "knowledge_base_file": "03_Recycle_Knowledge.txt",
+    "knowledge_base_section": "3.2 PLASTICS"
+  },
+  {
+    "id": "Q15",
+    "category": "Recycle",
+    "question_type": "Scenario",
+    "question": "Your local bin accepts glass bottles and jars. You have an empty jam jar and a broken drinking glass. Which item matches the bin label?",
+    "options": {
+      "A": "The broken drinking glass",
+      "B": "Both items",
+      "C": "Neither item",
+      "D": "The empty jam jar"
+    },
+    "hint": "Read what the bin accepts by item type.",
+    "correct_option": "D",
+    "correct_answer": "The empty jam jar",
+    "knowledge_base_file": "03_Recycle_Knowledge.txt",
+    "knowledge_base_section": "3.3 GLASS"
+  },
+  {
+    "id": "Q16",
+    "category": "Waste Disposal",
+    "question_type": "Fact",
+    "question": "Where should a household take a broken TV for disposal?",
+    "options": {
+      "A": "A paper recycling bin",
+      "B": "A garden-waste collection point",
+      "C": "A registered e-waste collection point that accepts TVs",
+      "D": "A bin for glass bottles"
+    },
+    "hint": "A TV is an electronic device.",
+    "correct_option": "C",
+    "correct_answer": "A registered e-waste collection point that accepts TVs",
+    "knowledge_base_file": "04_Waste_Disposal_Knowledge.txt",
+    "knowledge_base_section": "6. ELECTRICAL AND ELECTRONIC WASTE (E-WASTE)"
+  },
+  {
+    "id": "Q17",
+    "category": "Waste Disposal",
+    "question_type": "Fact",
+    "question": "What should you do with important photos before handing over an old phone for e-waste collection?",
+    "options": {
+      "A": "Make a backup",
+      "B": "Leave the only copy on the phone",
+      "C": "Delete the only copy",
+      "D": "Check for the photos after handing over the phone"
+    },
+    "hint": "Think about how you’ll see the photos once the phone is gone.",
+    "correct_option": "A",
+    "correct_answer": "Make a backup",
+    "knowledge_base_file": "04_Waste_Disposal_Knowledge.txt",
+    "knowledge_base_section": "6. ELECTRICAL AND ELECTRONIC WASTE (E-WASTE)"
+  },
+  {
+    "id": "Q18",
+    "category": "Waste Disposal",
+    "question_type": "Fact",
+    "question": "What type of collection should you look for when disposing of a used fluorescent tube?",
+    "options": {
+      "A": "A service that takes cardboard",
+      "B": "A service that accepts fluorescent lamps",
+      "C": "A bin for glass bottles and jars",
+      "D": "A food-waste collection service"
+    },
+    "hint": "A fluorescent tube is a lamp with its own collection requirements.",
+    "correct_option": "B",
+    "correct_answer": "A service that accepts fluorescent lamps",
+    "knowledge_base_file": "04_Waste_Disposal_Knowledge.txt",
+    "knowledge_base_section": "8. LAMPS AND LIGHTING WASTE"
+  },
+  {
+    "id": "Q19",
+    "category": "Waste Disposal",
+    "question_type": "Fact",
+    "question": "Which local service can deal with branches and grass cuttings, where available?",
+    "options": {
+      "A": "E-waste collection",
+      "B": "Glass recycling",
+      "C": "Paper recycling",
+      "D": "Garden-waste collection"
+    },
+    "hint": "Both materials come from trimming plants.",
+    "correct_option": "D",
+    "correct_answer": "Garden-waste collection",
+    "knowledge_base_file": "04_Waste_Disposal_Knowledge.txt",
+    "knowledge_base_section": "13. GARDEN WASTE"
+  },
+  {
+    "id": "Q20",
+    "category": "Waste Disposal",
+    "question_type": "Scenario",
+    "question": "A grown-up has some cooled cooking oil, and a nearby collection point accepts it. How should the oil be prepared for collection?",
+    "options": {
+      "A": "Put it in a suitable sealed container",
+      "B": "Mix it with engine oil",
+      "C": "Leave it in an open bowl",
+      "D": "Pour it down the sink"
+    },
+    "hint": "Think about how to carry the oil without spills or blocked pipes.",
+    "correct_option": "A",
+    "correct_answer": "Put it in a suitable sealed container",
+    "knowledge_base_file": "04_Waste_Disposal_Knowledge.txt",
+    "knowledge_base_section": "11. USED COOKING OIL, GREASE AND FATS"
+  },
+  {
+    "id": "Q21",
+    "category": "Material Identification",
+    "question_type": "Fact",
+    "question": "What material is a typical cereal box made from?",
+    "options": {
+      "A": "Glass",
+      "B": "Paperboard, a type of thick paper",
+      "C": "Aluminium",
+      "D": "Fabric"
+    },
+    "hint": "Think about what you see when you tear the side of the box.",
+    "correct_option": "B",
+    "correct_answer": "Paperboard, a type of thick paper",
+    "knowledge_base_file": "05_Material_Identification_Knowledge.txt",
+    "knowledge_base_section": "3. PAPER AND PAPERBOARD"
+  },
+  {
+    "id": "Q22",
+    "category": "Material Identification",
+    "question_type": "Fact",
+    "question": "Which material group does aluminium belong to?",
+    "options": {
+      "A": "Paper",
+      "B": "Plastic",
+      "C": "Glass",
+      "D": "Metal"
+    },
+    "hint": "Aluminium is also used in some drink cans and foil.",
+    "correct_option": "D",
+    "correct_answer": "Metal",
+    "knowledge_base_file": "05_Material_Identification_Knowledge.txt",
+    "knowledge_base_section": "6. METALS"
+  },
+  {
+    "id": "Q23",
+    "category": "Material Identification",
+    "question_type": "Fact",
+    "question": "A clothes label says 100% cotton. What kind of material is cotton?",
+    "options": {
+      "A": "A textile fibre",
+      "B": "A metal",
+      "C": "A glass coating",
+      "D": "A type of paperboard"
+    },
+    "hint": "Think about what a shirt can be woven or knitted from.",
+    "correct_option": "A",
+    "correct_answer": "A textile fibre",
+    "knowledge_base_file": "05_Material_Identification_Knowledge.txt",
+    "knowledge_base_section": "7. TEXTILES AND FIBRES"
+  },
+  {
+    "id": "Q24",
+    "category": "Material Identification",
+    "question_type": "Fact",
+    "question": "Which of these items is an example of electronic waste when discarded?",
+    "options": {
+      "A": "A cardboard box",
+      "B": "A banana peel",
+      "C": "An old mobile phone",
+      "D": "A glass jar"
+    },
+    "hint": "Which one contains electronic parts?",
+    "correct_option": "C",
+    "correct_answer": "An old mobile phone",
+    "knowledge_base_file": "05_Material_Identification_Knowledge.txt",
+    "knowledge_base_section": "14. ELECTRICAL AND ELECTRONIC EQUIPMENT"
+  },
+  {
+    "id": "Q25",
+    "category": "Material Identification",
+    "question_type": "Scenario",
+    "question": "Two clear bottles look alike. One is glass and one is plastic. What’s a better clue than their colour?",
+    "options": {
+      "A": "The colour of the cap",
+      "B": "The material marking on the bottle",
+      "C": "Which bottle is taller",
+      "D": "The colour of the drink label"
+    },
+    "hint": "Look for a label or code about the container itself.",
+    "correct_option": "B",
+    "correct_answer": "The material marking on the bottle",
+    "knowledge_base_file": "05_Material_Identification_Knowledge.txt",
+    "knowledge_base_section": "2. BASIC APPROACH TO IDENTIFYING AN ITEM"
+  },
+  {
+    "id": "Q26",
+    "category": "Waste Separation",
+    "question_type": "Fact",
+    "question": "Why keep food scraps separate from dry paper?",
+    "options": {
+      "A": "To make the paper heavier",
+      "B": "To help the paper soak up liquid",
+      "C": "To keep the paper clean and dry",
+      "D": "To make the scraps easier to mix with paper"
+    },
+    "hint": "Think about what happens when wet food touches paper.",
+    "correct_option": "C",
+    "correct_answer": "To keep the paper clean and dry",
+    "knowledge_base_file": "06_Waste_Separation_Knowledge.txt",
+    "knowledge_base_section": "6. WHY KEEP DRY RECYCLABLES SEPARATE FROM WET ORGANIC WASTE?"
+  },
+  {
+    "id": "Q27",
+    "category": "Waste Separation",
+    "question_type": "Fact",
+    "question": "What should you check first when choosing between two sorting bins?",
+    "options": {
+      "A": "Which bin is bigger",
+      "B": "Which bin is closer",
+      "C": "Which bin has the newest lid",
+      "D": "The labels showing what each bin accepts"
+    },
+    "hint": "Look for words or pictures that tell you what goes where.",
+    "correct_option": "D",
+    "correct_answer": "The labels showing what each bin accepts",
+    "knowledge_base_file": "06_Waste_Separation_Knowledge.txt",
+    "knowledge_base_section": "9. BIN COLOURS AND LABELS"
+  },
+  {
+    "id": "Q28",
+    "category": "Waste Separation",
+    "question_type": "Fact",
+    "question": "How can you prepare an empty cardboard box for the paper bin if the local programme accepts it?",
+    "options": {
+      "A": "Flatten the box",
+      "B": "Fill it with mixed rubbish",
+      "C": "Wet it so it folds more easily",
+      "D": "Leave it open with food inside"
+    },
+    "hint": "Think about how to make it take up less space.",
+    "correct_option": "A",
+    "correct_answer": "Flatten the box",
+    "knowledge_base_file": "06_Waste_Separation_Knowledge.txt",
+    "knowledge_base_section": "7. HOW TO PREPARE WASTE BEFORE SEPARATION"
+  },
+  {
+    "id": "Q29",
+    "category": "Waste Separation",
+    "question_type": "Fact",
+    "question": "What should you remove from a food container before putting it with accepted recyclables?",
+    "options": {
+      "A": "The label on the bin",
+      "B": "Any leftover food and drink",
+      "C": "The receipt in your shopping bag",
+      "D": "The lid of the recycling bin"
+    },
+    "hint": "Check what’s inside the container.",
+    "correct_option": "B",
+    "correct_answer": "Any leftover food and drink",
+    "knowledge_base_file": "06_Waste_Separation_Knowledge.txt",
+    "knowledge_base_section": "7. HOW TO PREPARE WASTE BEFORE SEPARATION"
+  },
+  {
+    "id": "Q30",
+    "category": "Waste Separation",
+    "question_type": "Scenario",
+    "question": "After a snack, you have a banana peel and a clean sheet of paper. There’s a food-scrap container and a paper bin. How should you sort them?",
+    "options": {
+      "A": "Put both in the paper bin",
+      "B": "Put both in the food-scrap container",
+      "C": "Put the peel in food scraps and the sheet in paper",
+      "D": "Wrap the peel in the sheet and put both in the paper bin"
+    },
+    "hint": "Give each item the bin meant for its material.",
+    "correct_option": "C",
+    "correct_answer": "Put the peel in food scraps and the sheet in paper",
+    "knowledge_base_file": "06_Waste_Separation_Knowledge.txt",
+    "knowledge_base_section": "4. HOW TO SET UP A HOUSEHOLD WASTE-SEPARATION SYSTEM"
+  },
+  {
+    "id": "Q31",
+    "category": "Composting",
+    "question_type": "Fact",
+    "question": "Which of these is a suitable dry material for a home compost pile?",
+    "options": {
+      "A": "A plastic wrapper",
+      "B": "Dry leaves",
+      "C": "A metal can",
+      "D": "A glass lid"
+    },
+    "hint": "Look for dry material that came from a plant.",
+    "correct_option": "B",
+    "correct_answer": "Dry leaves",
+    "knowledge_base_file": "07_Composting_Knowledge.txt",
+    "knowledge_base_section": "4. GREEN MATERIALS AND BROWN MATERIALS"
+  },
+  {
+    "id": "Q32",
+    "category": "Composting",
+    "question_type": "Fact",
+    "question": "Which of these kitchen scraps can go in a typical home compost pile?",
+    "options": {
+      "A": "A plastic bag",
+      "B": "A glass bottle",
+      "C": "A metal lid",
+      "D": "Vegetable peels"
+    },
+    "hint": "Think of something left over after preparing vegetables.",
+    "correct_option": "D",
+    "correct_answer": "Vegetable peels",
+    "knowledge_base_file": "07_Composting_Knowledge.txt",
+    "knowledge_base_section": "4. GREEN MATERIALS AND BROWN MATERIALS"
+  },
+  {
+    "id": "Q33",
+    "category": "Composting",
+    "question_type": "Fact",
+    "question": "Why do people sometimes mix or turn a compost pile?",
+    "options": {
+      "A": "To help air reach the material inside",
+      "B": "To stop the scraps breaking down",
+      "C": "To keep all the air out",
+      "D": "To make the pile hold more water"
+    },
+    "hint": "The organisms breaking down the scraps need air.",
+    "correct_option": "A",
+    "correct_answer": "To help air reach the material inside",
+    "knowledge_base_file": "07_Composting_Knowledge.txt",
+    "knowledge_base_section": "14. AERATION AND TURNING"
+  },
+  {
+    "id": "Q34",
+    "category": "Composting",
+    "question_type": "Fact",
+    "question": "Which description best matches compost that’s ready to use?",
+    "options": {
+      "A": "Very wet with a rotten smell",
+      "B": "Full of fresh food scraps",
+      "C": "Dark and crumbly with an earthy smell",
+      "D": "Mostly unchanged peels and leaves"
+    },
+    "hint": "Finished compost starts to look and smell more like soil.",
+    "correct_option": "C",
+    "correct_answer": "Dark and crumbly with an earthy smell",
+    "knowledge_base_file": "07_Composting_Knowledge.txt",
+    "knowledge_base_section": "16. HOW TO KNOW WHEN COMPOST IS READY"
+  },
+  {
+    "id": "Q35",
+    "category": "Composting",
+    "question_type": "Scenario",
+    "question": "After heavy rain, a home compost pile feels soggy. Which material can help absorb extra moisture?",
+    "options": {
+      "A": "More water",
+      "B": "Dry leaves",
+      "C": "Wet vegetable scraps",
+      "D": "A plastic wrapper"
+    },
+    "hint": "Choose something dry that can go into compost.",
+    "correct_option": "B",
+    "correct_answer": "Dry leaves",
+    "knowledge_base_file": "07_Composting_Knowledge.txt",
+    "knowledge_base_section": "13. MOISTURE MANAGEMENT"
+  },
+  {
+    "id": "Q36",
+    "category": "Environmental Awareness",
+    "question_type": "Fact",
+    "question": "What do the three Rs stand for?",
+    "options": {
+      "A": "Reduce, Reuse and Recycle",
+      "B": "Remove, Refill and Repair",
+      "C": "Recycle, Rebuild and Replace",
+      "D": "Refill, Recover and Remove"
+    },
+    "hint": "Think of using less, using again and making new material.",
+    "correct_option": "A",
+    "correct_answer": "Reduce, Reuse and Recycle",
+    "knowledge_base_file": "08_Environmental_Awareness_Knowledge.txt",
+    "knowledge_base_section": "12. WASTE, THE 3R PRINCIPLE AND CIRCULAR ECONOMY"
+  },
+  {
+    "id": "Q37",
+    "category": "Environmental Awareness",
+    "question_type": "Fact",
+    "question": "A plastic wrapper is left on the street. It rains heavily. How could the wrapper end up in a river?",
+    "options": {
+      "A": "It can only reach a river if a recycling truck takes it there",
+      "B": "It must be burned first",
+      "C": "It has to break down before it can move",
+      "D": "Rainwater can wash it into a drain that leads to a river"
+    },
+    "hint": "Think about where rainwater flows after it runs off the road.",
+    "correct_option": "D",
+    "correct_answer": "Rainwater can wash it into a drain that leads to a river",
+    "knowledge_base_file": "08_Environmental_Awareness_Knowledge.txt",
+    "knowledge_base_section": "8.5 Plastic pollution and marine litter"
+  },
+  {
+    "id": "Q38",
+    "category": "Environmental Awareness",
+    "question_type": "Fact",
+    "question": "Why does avoiding food waste help save water?",
+    "options": {
+      "A": "Food in the bin turns into water",
+      "B": "Water is used to grow and produce food",
+      "C": "Food only needs water after it is thrown away",
+      "D": "Buying extra food returns water to farms"
+    },
+    "hint": "Think about what crops need before food reaches the shop.",
+    "correct_option": "B",
+    "correct_answer": "Water is used to grow and produce food",
+    "knowledge_base_file": "08_Environmental_Awareness_Knowledge.txt",
+    "knowledge_base_section": "13. FOOD WASTE AND SUSTAINABLE FOOD CHOICES"
+  },
+  {
+    "id": "Q39",
+    "category": "Environmental Awareness",
+    "question_type": "Fact",
+    "question": "Which action helps keep public spaces and waterways free of litter?",
+    "options": {
+      "A": "Sweep rubbish into a drain",
+      "B": "Push litter under a bench",
+      "C": "Join an organised litter clean-up",
+      "D": "Move litter from a park to an empty lot"
+    },
+    "hint": "Think about which action removes litter for proper disposal.",
+    "correct_option": "C",
+    "correct_answer": "Join an organised litter clean-up",
+    "knowledge_base_file": "08_Environmental_Awareness_Knowledge.txt",
+    "knowledge_base_section": "24. PRACTICAL ENVIRONMENTALLY FRIENDLY HABITS"
+  },
+  {
+    "id": "Q40",
+    "category": "Environmental Awareness",
+    "question_type": "Scenario",
+    "question": "Your class leaves the room for the rest of the afternoon, and no one else will use it. What can you do to save electricity?",
+    "options": {
+      "A": "Turn off the lights that aren’t needed",
+      "B": "Keep the lights on until tomorrow",
+      "C": "Switch on the fans before leaving",
+      "D": "Close the curtains and leave the lights on"
+    },
+    "hint": "Think about which equipment the empty room still needs.",
+    "correct_option": "A",
+    "correct_answer": "Turn off the lights that aren’t needed",
+    "knowledge_base_file": "08_Environmental_Awareness_Knowledge.txt",
+    "knowledge_base_section": "24. PRACTICAL ENVIRONMENTALLY FRIENDLY HABITS"
+  }
+]

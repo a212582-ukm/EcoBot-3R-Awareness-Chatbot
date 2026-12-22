@@ -1,0 +1,22 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "similarity": "cosine_similarity",
+  "faiss_index_type": "IndexFlatIP",
+  "embeddings_normalized": true,
+  "embedding_dimension": 384,
+  "chunk_max_words": 180,
+  "chunk_overlap_words": 30,
+  "minimum_chunk_words": 20,
+  "source_documents": [
+    "01_Reduce_Waste_Reduction_Knowledge.txt",
+    "02_Reuse_Knowledge.txt",
+    "03_Recycle_Knowledge.txt",
+    "04_Waste_Disposal_Knowledge.txt",
+    "05_Material_Identification_Knowledge.txt",
+    "06_Waste_Separation_Knowledge.txt",
+    "07_Composting_Knowledge.txt",
+    "08_Environmental_Awareness_Knowledge.txt"
+  ],
+  "number_of_documents": 8,
+  "number_of_chunks": 215
+}
