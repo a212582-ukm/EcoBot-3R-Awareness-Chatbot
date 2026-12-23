@@ -6,7 +6,8 @@
   "embedding_dimension": 384,
   "chunk_max_words": 180,
   "chunk_overlap_words": 30,
-  "minimum_chunk_words": 20,
+  "chunk_strategy": "section_aware",
+  "short_tail_merge_target_words": 20,
   "source_documents": [
     "01_Reduce_Waste_Reduction_Knowledge.txt",
     "02_Reuse_Knowledge.txt",
@@ -18,5 +19,5 @@
     "08_Environmental_Awareness_Knowledge.txt"
   ],
   "number_of_documents": 8,
-  "number_of_chunks": 215
+  "number_of_chunks": 248
 }

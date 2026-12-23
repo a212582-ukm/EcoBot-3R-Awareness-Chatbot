@@ -1,0 +1,105 @@
+﻿query,status,answer,number_of_sources,source_documents
+How can I reduce plastic waste at home?,generated,"To cut down on plastic waste at home, try these practical habits:
+
+1. **Use reusable items** – Keep reusable shopping bags, food containers, and drink bottles handy so you can skip disposable ones whenever possible.  
+   *[S1]* *[S2]*  
+
+2. **Choose products with minimal packaging** – Compare items and pick those that use less or no plastic packaging, while still keeping the product safe and fresh.  
+   *[S1]*  
+
+3. **Decline unnecessary disposable packaging** – If a shop or food provider offers a reusable option, say no to single‑use plastic wrappers or bags.  
+   *[S1]*  
+
+4. **Avoid expanded polystyrene** – This type of plastic is hard to recycle and is discouraged by local guidance.  
+   *[S1]*  
+
+5. **Use food covers or lidded containers** instead of plastic wrap when storing leftovers.  
+   *[S1]*  
+
+6. **Separate recyclables properly** – Keep a dedicated bin for plastics that can be recycled (e.g., PET bottles, HDPE bottles, PP containers). Empty, rinse, and dry them before placing them in the bin.  
+   *[S3]* *[S4]*  
+
+7. **Reduce single‑use items** – Opt for refillable or reusable alternatives for everyday products (e.g., refillable cleaning bottles, reusable coffee cups).  
+   *[S2]*  
+
+By consistently applying these steps, you’ll significantly lower the amount of plastic that ends up in your household waste stream.",4,01_Reduce_Waste_Reduction_Knowledge.txt; 03_Recycle_Knowledge.txt; 06_Waste_Separation_Knowledge.txt; 08_Environmental_Awareness_Knowledge.txt
+What are some ways to reuse empty glass jars?,generated,"Empty glass jars can be repurposed in a variety of practical ways, as long as they are clean, intact, and food‑safe. Some common reuse ideas include:
+
+- **Storage** – Use a clean jar to keep pantry items (spices, grains, nuts), craft supplies, or small household items.  
+- **Organization** – Store office supplies, jewelry, or craft tools in jars to keep them tidy.  
+- **Gift packaging** – Fill a jar with homemade treats, candles, or small gifts for a charming presentation.  
+- **DIY projects** – Convert jars into planters for herbs or succulents, or use them as candle holders or lanterns.  
+- **Kitchen uses** – Store homemade sauces, pickles, or preserves in a jar that has been properly rinsed and sterilized.  
+
+**Important precautions**  
+- Do not reuse jars that previously held chemicals, pesticides, fuels, or other hazardous substances for food or drinking water.  
+- Check that the jar is food‑safe and suitable for heating, freezing, or dishwashing if you plan to use it for those purposes.  
+- Follow the manufacturer’s instructions and any local collection or return rules when reusing packaging.  
+
+These suggestions are based on the reuse guidelines for packaging and containers. [S4]",4,02_Reuse_Knowledge.txt; 03_Recycle_Knowledge.txt; 06_Waste_Separation_Knowledge.txt
+Can aluminium cans be recycled?,generated,"Yes – aluminium beverage cans are a common recyclable item.  
+- Most local recycling programmes accept them, and they are often listed under the “metal” or “plastic and metal cans” categories in bin‑colour schemes.  
+- To recycle them, empty the cans, remove any food residue, rinse if required, and let them drain. Flatten or crush them only if the local collector’s instructions allow it; otherwise keep them intact. Keep sharp edges or damaged metal safely contained.  
+
+These steps are supported by the retrieved information:  
+- Acceptance of aluminium cans is noted in the metals section [S1] and [S2].  
+- The bin‑colour guidelines for Malaysia list aluminium drink cans under the orange bin for plastic and metal cans [S3].",4,03_Recycle_Knowledge.txt; 06_Waste_Separation_Knowledge.txt
+"How should I separate plastic, paper and food waste?",generated,"To keep your household waste clean and ready for recycling or composting, follow these simple steps:
+
+1. **Set up clear, labelled containers**  
+   • One for paper and cardboard  
+   • One for accepted plastic containers (and other clean plastics if your local program accepts them)  
+   • One for food and wet organic waste  
+   (The exact number of bins depends on your local collection rules)【S3】.
+
+2. **Keep paper and cardboard dry**  
+   • Store newspapers, magazines, office paper, envelopes, paper bags, and corrugated cardboard in the paper bin.  
+   • Flatten cardboard boxes to save space and remove non‑paper parts when allowed.  
+   • Do not mix paper with food scraps or liquids, as this contaminates the recyclables and makes storage harder【S4】【S1】.
+
+3. **Separate plastic properly**  
+   • Place clean, dry plastic containers (bottles, tubs, etc.) in the plastic bin.  
+   • If your local collector accepts mixed dry recyclables, you may combine plastic with paper, glass, and metal; otherwise keep them in a separate bin【S3】【S2】.
+
+4. **Keep food waste separate**  
+   • Put all food scraps, fruit peels, vegetable trimmings, and other organic waste in the food bin.  
+   • Empty the food bin regularly to avoid odors and pests【S1】【S2】.
+
+5. **Follow local instructions**  
+   • Some programs accept a single dry‑recyclable stream (paper, plastic, glass, metal together), while others require each material to be separated.  
+   • Always check your local collector’s guidelines for any special rules (e.g., batteries, e‑waste)【S2】【S3】.
+
+By keeping paper, plastic, and food waste in separate, clearly labelled containers and ensuring each is kept clean and dry, you’ll reduce contamination, improve recycling quality, and make composting or treatment of organic waste easier.",4,06_Waste_Separation_Knowledge.txt
+How can I make compost from kitchen scraps?,generated,"To make compost from kitchen scraps at home, follow these practical steps:
+
+1. **Separate the scraps**  
+   Keep food scraps (fruit, vegetable peels, coffee grounds, tea leaves, eggshells) separate from non‑organic waste. Avoid meat, dairy, oily or heavily salted foods unless your system specifically accepts them, as they can attract pests or cause odors【S2】【S3】.
+
+2. **Choose a composting method**  
+   Pick a method that fits your space—e.g., a covered bin, a simple pile, or a bokashi system. Use a covered, well‑managed system to keep pests out and control moisture【S4】.
+
+3. **Build the pile**  
+   - Start with a layer of coarse brown material (dry leaves, shredded cardboard) to support airflow.  
+   - Add a layer of green kitchen scraps.  
+   - Cover wet scraps with more brown material to reduce flies and odors.  
+   - Continue layering or mix according to your bin’s design【S1】.
+
+4. **Maintain moisture**  
+   The mix should feel like a wrung‑out sponge—moist but not dripping. Add water if too dry, or dry leaves/cardboard if too wet【S1】.
+
+5. **Ensure airflow**  
+   Turn or mix the pile periodically to keep it porous and avoid compaction. This helps the material decompose properly【S1】.
+
+6. **Monitor the compost**  
+   Check temperature, moisture, smell, and texture. Add more brown or green material as needed. Let the compost cool and cure before using it in gardens or landscaping【S1】【S4】.
+
+By following these steps, you’ll create a healthy compost that turns kitchen scraps into a nutrient‑rich soil amendment.",4,03_Recycle_Knowledge.txt; 07_Composting_Knowledge.txt
+Why is environmental awareness important?,generated,"Environmental awareness is important because it equips people with the knowledge and mindset needed to protect the planet and their own well‑being. It helps individuals:
+
+* **Understand the causes and consequences of environmental problems** and see how everyday actions affect natural resources and ecosystems【S2】.  
+* **Make informed choices** about products, energy, water, transport and waste, thereby reducing unnecessary resource use and pollution【S2】.  
+* **Protect biodiversity and natural habitats** by recognizing the value of ecosystems and the impacts of human activity【S2】.  
+* **Prepare for and respond to environmental risks** such as climate change and extreme weather, improving resilience for communities and future generations【S2】.  
+* **Participate in community and public decision‑making**, supporting sustainable development and responsible stewardship of the environment【S2】.
+
+In short, environmental awareness is the foundation for responsible actions that safeguard natural resources, public health, and the quality of life for present and future generations【S1】【S2】.",4,08_Environmental_Awareness_Knowledge.txt

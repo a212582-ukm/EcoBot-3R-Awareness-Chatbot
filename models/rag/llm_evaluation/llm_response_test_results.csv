@@ -1,0 +1,68 @@
+﻿query,status,answer,number_of_sources,source_documents
+How can I reduce plastic waste at home?,generated,"I’m sorry, but the information provided in the retrieved context does not include specific guidance on how to reduce plastic waste at home. If you have more details or a particular aspect you’d like to focus on (e.g., reusable alternatives, local recycling rules, or household habits), please let me know and I’ll do my best to help.",4,04_Waste_Disposal_Knowledge.txt; 06_Waste_Separation_Knowledge.txt
+What are some ways to reuse empty glass jars?,generated,"Empty glass jars can be repurposed in a few practical ways:
+
+- **Pencil or office supply holder** – a suitable old jar can become a handy pencil holder or a small desk organizer.  
+- **General storage** – use jars to keep non‑food household items such as craft supplies, office supplies, or small tools.  
+- **Drawer or shelf organizer** – a sturdy jar can help keep drawers tidy by separating items.
+
+These ideas are practical and safe when the jar is clean and free of sharp edges or chemical residues.  
+[ S4 ]",4,02_Reuse_Knowledge.txt; 03_Recycle_Knowledge.txt; 06_Waste_Separation_Knowledge.txt
+Can aluminium cans be recycled?,generated,"Yes. Aluminium beverage cans are a common item accepted by most local recycling programmes. To recycle them, make sure the cans are empty, rinse or drain any residue, and follow any local instructions about flattening or crushing them. Note that metal acceptance can vary between household recycling bins and scrap‑metal collection services, so check your local guidelines for any specific requirements. [S1] [S2] [S3]",4,03_Recycle_Knowledge.txt; 06_Waste_Separation_Knowledge.txt
+"How should I separate plastic, paper and food waste?",generated,"**Separating plastic, paper and food waste**
+
+| Material | What to do | Key points |
+|----------|------------|------------|
+| **Paper & cardboard** | • Keep dry and clean. <br>• Separate from food scraps and liquids. <br>• Flatten cardboard boxes to save space. <br>• Remove non‑paper parts (e.g., plastic lids) when the collector allows. <br>• Separate heavily soiled or greasy paper from clean paper. <br>• Follow local rules for coated paper, cartons, books, etc. | [S1] [S3] |
+| **Plastic** | • Separate plastic containers (e.g., PET bottles, HDPE bottles, PP food containers) from other recyclables. <br>• If your local programme has a dedicated route, separate plastic packaging and films. <br>• Do not assume all plastics are accepted; check local guidelines. | [S1] |
+| **Food waste** | • Keep in a covered container to avoid odors and pests. <br>• Empty the container regularly. <br>• Separate organic waste from paper and plastic to reduce contamination and improve composting or treatment. | [S2] [S4] |
+
+**General container practices**
+
+- Use clear labels and examples of accepted items. <br>
+- Keep containers accessible and easy to use. <br>
+- Prevent liquids from leaking between categories. <br>
+- Clean containers regularly and avoid overfilling. <br>
+- Store waste safely while waiting for collection. | [S3] |
+
+If your local collection service has specific rules (e.g., whether to rinse containers or how to handle coated paper), follow those instructions rather than assuming a universal approach.",4,06_Waste_Separation_Knowledge.txt
+How can I make compost from kitchen scraps?,generated,"To make compost from kitchen scraps, follow these practical steps:
+
+1. **Start with a base of coarse brown material**  
+   - Use dry leaves, shredded cardboard, or other carbon‑rich material to support airflow.  
+   - *[S1]*
+
+2. **Add your green kitchen scraps**  
+   - Include fruit and vegetable peels, coffee grounds, and fresh grass clippings.  
+   - Cover wet scraps with a layer of brown material to reduce flies and odors.  
+   - *[S1]*
+
+3. **Maintain proper moisture**  
+   - The mix should feel like a wrung‑out sponge: moist but not dripping.  
+   - If too dry, add water gradually; if too wet, add more dry brown material.  
+   - *[S1]*
+
+4. **Keep the pile airy**  
+   - Turn or mix the pile periodically (if your system requires it) to avoid compaction and keep it porous.  
+   - *[S1]*
+
+5. **Monitor and let it mature**  
+   - Check temperature, moisture, smell, and texture.  
+   - Add suitable materials as needed and allow the compost to cool and cure before using it.  
+   - *[S1]*
+
+6. **Avoid unsuitable items**  
+   - Do not add meat, fish, dairy, oily foods, large amounts of bread or starches, pet waste, or any hazardous materials.  
+   - Avoid plastic, glass, metal, and other non‑compostable items.  
+   - *[S2]*, *[S3]*
+
+By layering brown and green materials, keeping the right moisture level, ensuring airflow, and avoiding the listed unsuitable items, your kitchen scraps will break down into rich compost ready for garden use.",4,07_Composting_Knowledge.txt
+Why is environmental awareness important?,generated,"Environmental awareness matters because it equips people to:
+
+* **Understand the causes and consequences of environmental problems** and how their daily actions affect natural resources and ecosystems [S1].
+* **Recognise the impact of everyday choices** on products, energy, water, transport and waste, enabling informed decisions that can prevent pollution and reduce unnecessary resource use [S1].
+* **Protect biodiversity and natural habitats** and prepare for and respond to environmental risks [S1].
+* **Participate in community and public decision‑making** and support sustainable development for current and future generations [S1].
+* **Translate knowledge into practical actions** such as the 3Rs—reduce, reuse, recycle—which lower resource extraction, demand for new goods, and waste entering the environment [S2].
+
+In short, environmental awareness helps people make choices that safeguard ecosystems, human health, and the planet’s long‑term well‑being [S3].",4,08_Environmental_Awareness_Knowledge.txt
