@@ -10,3 +10,4 @@ python-dotenv
 scikit-learn
 seaborn
 sentence-transformers
+streamlit
