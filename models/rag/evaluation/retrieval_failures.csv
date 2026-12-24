@@ -1,99 +1,108 @@
 ﻿faq_id,question,intent,expected_source,top1_source,top1_similarity,first_relevant_rank,top1_correct,recall_at_3,recall_at_5,mrr
-FAQ001,How can I reduce household waste?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.6865559816360474,3.0,False,True,True,0.3333333333333333
-FAQ002,What can I do to reduce plastic waste at home?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.5964233875274658,,False,False,False,0.0
-FAQ003,How can I reduce food waste in my kitchen?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.5984032154083252,3.0,False,True,True,0.3333333333333333
-FAQ006,How can I reduce the amount of rubbish I produce?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.5756653547286987,,False,False,False,0.0
-FAQ009,What are simple ways to reduce water use at home?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.5502447485923767,3.0,False,True,True,0.3333333333333333
-FAQ012,What are some ways to produce less waste?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.62404465675354,2.0,False,True,True,0.5
-FAQ013,How can I cut down on the trash from my household?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.5893745422363281,,False,False,False,0.0
-FAQ016,How can I waste less food during the week?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.48757603764533997,2.0,False,True,True,0.5
-FAQ017,What are easy ways to consume fewer resources?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.5287715196609497,3.0,False,True,True,0.3333333333333333
-FAQ018,How can I minimise the waste I create every day?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.5295982360839844,,False,False,False,0.0
-FAQ022,I often throw away vegetables that I forget in the fridge. How can I prevent this?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.4192544221878052,,False,False,False,0.0
-FAQ024,I bring home many plastic bags after shopping. What can I change?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,02_Reuse_Knowledge.txt,0.5987845659255981,2.0,False,True,True,0.5
-FAQ027,My workplace uses lots of single-use stationery. How can we reduce it?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,02_Reuse_Knowledge.txt,0.43940821290016174,3.0,False,True,True,0.3333333333333333
-FAQ028,I want to organise a low-waste birthday party. Where should I start?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.37438488006591797,3.0,False,True,True,0.3333333333333333
-FAQ033,What reusable items can replace common disposable products?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,02_Reuse_Knowledge.txt,0.656367301940918,,False,False,False,0.0
-FAQ035,What should I bring when shopping to avoid single-use bags?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,02_Reuse_Knowledge.txt,0.6178162097930908,3.0,False,True,True,0.3333333333333333
-FAQ036,How can I store food so it lasts and is not wasted?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.612153947353363,2.0,False,True,True,0.5
-FAQ039,How can I reduce water use without affecting hygiene?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.5377733707427979,3.0,False,True,True,0.3333333333333333
-FAQ040,What should I do before throwing away food that may still be usable?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5272709131240845,,False,False,False,0.0
-FAQ041,Tips to cut down on plastic?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.4029214382171631,5.0,False,False,True,0.2
-FAQ042,How do I waste less food?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.6155592203140259,2.0,False,True,True,0.5
-FAQ044,Any easy low-waste habits?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.5944072008132935,2.0,False,True,True,0.5
-FAQ047,How do I stop overbuying groceries?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,02_Reuse_Knowledge.txt,0.35351598262786865,4.0,False,False,True,0.25
-FAQ049,How can my family make less rubbish?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.3721160292625427,5.0,False,False,True,0.2
-FAQ050,Quick tips for reducing waste?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6451129913330078,2.0,False,True,True,0.5
-FAQ051,What does reuse mean in the 3R principle?,REUSE,02_Reuse_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.6011024713516235,3.0,False,True,True,0.3333333333333333
-FAQ052,How can I reuse glass jars at home?,REUSE,02_Reuse_Knowledge.txt,03_Recycle_Knowledge.txt,0.6097673177719116,4.0,False,False,True,0.25
-FAQ063,How do I find a second life for an empty jar?,REUSE,02_Reuse_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.3930695056915283,4.0,False,False,True,0.25
-FAQ064,Can unwanted belongings be passed on to someone else?,REUSE,02_Reuse_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.4959721565246582,2.0,False,True,True,0.5
-FAQ071,I have several clean jars at home. What could I use them for?,REUSE,02_Reuse_Knowledge.txt,03_Recycle_Knowledge.txt,0.4304811954498291,4.0,False,False,True,0.25
-FAQ074,I have cardboard boxes after moving house. How can I use them again?,REUSE,02_Reuse_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.48559337854385376,3.0,False,True,True,0.3333333333333333
-FAQ080,I have leftover fabric from sewing. What can I make or use it for?,REUSE,02_Reuse_Knowledge.txt,05_Material_Identification_Knowledge.txt,0.5327943563461304,3.0,False,True,True,0.3333333333333333
-FAQ081,What should I check before donating a used electrical appliance?,REUSE,02_Reuse_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.5525532960891724,2.0,False,True,True,0.5
-FAQ102,How should I prepare paper for recycling?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.7028149366378784,2.0,False,True,True,0.5
-FAQ104,Can I recycle glass bottles and jars?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6633297204971313,2.0,False,True,True,0.5
-FAQ105,Are aluminium cans recyclable?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5741322040557861,2.0,False,True,True,0.5
-FAQ111,Are empty drink bottles accepted for recycling?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6019992828369141,2.0,False,True,True,0.5
-FAQ113,Is corrugated cardboard suitable for material recovery?,RECYCLE,03_Recycle_Knowledge.txt,05_Material_Identification_Knowledge.txt,0.5905700922012329,2.0,False,True,True,0.5
-FAQ114,Can glass jars go to a recycling collection point?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6881732940673828,2.0,False,True,True,0.5
-FAQ115,Can used soda cans be processed into new aluminium?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5048320889472961,3.0,False,True,True,0.3333333333333333
-FAQ121,I have rinsed plastic drink bottles. Can I put them out for recycling?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6423109769821167,2.0,False,True,True,0.5
-FAQ122,My paper is wet from a spill. Should I include it with clean paper?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.46470221877098083,2.0,False,True,True,0.5
-FAQ125,I finished a canned drink. What should I do with the empty aluminium can?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6069349646568298,2.0,False,True,True,0.5
-FAQ126,My plastic container has a number 5 symbol. Can I assume it is accepted?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5576366186141968,3.0,False,True,True,0.3333333333333333
-FAQ130,A package has a chasing-arrows symbol. Does that guarantee recyclability?,RECYCLE,03_Recycle_Knowledge.txt,05_Material_Identification_Knowledge.txt,0.4725773334503174,2.0,False,True,True,0.5
-FAQ133,How can I prepare aluminium cans for recycling?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.690624475479126,2.0,False,True,True,0.5
-FAQ134,What should I remove from paper before recycling it?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6743236184120178,2.0,False,True,True,0.5
-FAQ137,How should I keep recyclable materials before collection?,RECYCLE,03_Recycle_Knowledge.txt,02_Reuse_Knowledge.txt,0.6391692161560059,2.0,False,True,True,0.5
-FAQ138,How can I avoid contaminating a recycling bin with food residue?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6760778427124023,5.0,False,False,True,0.2
-FAQ140,How can I tell whether a collection point accepts beverage cartons?,RECYCLE,03_Recycle_Knowledge.txt,05_Material_Identification_Knowledge.txt,0.513083815574646,2.0,False,True,True,0.5
-FAQ142,Paper recycling—how do I prepare it?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.7122024297714233,2.0,False,True,True,0.5
-FAQ144,Where do glass jars go for recycling?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6573219299316406,2.0,False,True,True,0.5
-FAQ151,How should I dispose of household batteries?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.7007980346679688,3.0,False,True,True,0.3333333333333333
-FAQ159,How should I dispose of broken glass?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,03_Recycle_Knowledge.txt,0.6438360214233398,,False,False,False,0.0
-FAQ160,Where should garden waste go when I cannot compost it?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.656343936920166,2.0,False,True,True,0.5
-FAQ161,What is the proper way to get rid of used batteries?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5220937728881836,2.0,False,True,True,0.5
-FAQ169,How can I throw away shattered glass without causing injuries?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,03_Recycle_Knowledge.txt,0.5384647846221924,,False,False,False,0.0
-FAQ170,What options are available for disposing of garden cuttings?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5181142091751099,,False,False,False,0.0
-FAQ173,My old computer no longer works. Can it go with ordinary rubbish?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.3387708067893982,4.0,False,False,True,0.25
-FAQ177,My sofa is too large for the normal rubbish bin. What can I arrange?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.45436161756515503,2.0,False,True,True,0.5
-FAQ179,A drinking glass shattered on the floor. How should I dispose of the pieces?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,03_Recycle_Knowledge.txt,0.5753964185714722,,False,False,False,0.0
-FAQ180,I cut branches in my garden but do not have a compost bin. What can I do?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,07_Composting_Knowledge.txt,0.5318358540534973,,False,False,False,0.0
-FAQ184,How should leftover paint be stored while waiting for collection advice?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,02_Reuse_Knowledge.txt,0.3963469862937927,,False,False,False,0.0
-FAQ189,How can I package broken glass to reduce the risk of injury?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,03_Recycle_Knowledge.txt,0.5654224753379822,,False,False,False,0.0
-FAQ197,How do I dispose of an old sofa?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,02_Reuse_Knowledge.txt,0.4650023579597473,2.0,False,True,True,0.5
-FAQ199,What's the safest way to bin broken glass?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6407985687255859,,False,False,False,0.0
-FAQ202,What is the difference between PET and HDPE plastic?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,03_Recycle_Knowledge.txt,0.576539933681488,2.0,False,True,True,0.5
-FAQ204,What does the recycling number on a plastic item indicate?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,03_Recycle_Knowledge.txt,0.6898212432861328,2.0,False,True,True,0.5
-FAQ209,How can I tell whether an item is biodegradable?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,07_Composting_Knowledge.txt,0.5323039293289185,2.0,False,True,True,0.5
-FAQ212,What distinguishes PET from high-density polyethylene?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,03_Recycle_Knowledge.txt,0.5563087463378906,2.0,False,True,True,0.5
-FAQ216,Can a clear container be plastic rather than glass?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5893098711967468,5.0,False,False,True,0.2
-FAQ219,How can I verify a product's biodegradable claim?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.4323195219039917,2.0,False,True,True,0.5
-FAQ220,Does knowing the material automatically tell me where to recycle it?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,03_Recycle_Knowledge.txt,0.5650222301483154,,False,False,False,0.0
-FAQ238,How can I verify whether a product is certified biodegradable?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,07_Composting_Knowledge.txt,0.4687137007713318,2.0,False,True,True,0.5
-FAQ246,Clear container: glass or plastic?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5444211959838867,4.0,False,False,True,0.25
-FAQ249,Is this really biodegradable?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,07_Composting_Knowledge.txt,0.4322260618209839,2.0,False,True,True,0.5
-FAQ250,"If I identify it, can I recycle it?",MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,02_Reuse_Knowledge.txt,0.5381692051887512,3.0,False,True,True,0.3333333333333333
-FAQ254,Where should I put food scraps when sorting waste?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.6134530305862427,2.0,False,True,True,0.5
-FAQ259,Where should I put items that cannot be recycled?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.6888624429702759,,False,False,False,0.0
-FAQ260,Can different types of recyclable materials be mixed together?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.5576691627502441,4.0,False,False,True,0.25
-FAQ261,What is the correct way to sort rubbish at home?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.5804697275161743,4.0,False,False,True,0.25
-FAQ264,Which waste category should vegetable peels go into?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.49907684326171875,3.0,False,True,True,0.3333333333333333
-FAQ266,Should used batteries be placed with ordinary recyclable materials?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.630801796913147,3.0,False,True,True,0.3333333333333333
-FAQ270,Do all recycling services require materials to be sorted separately?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.6868684887886047,2.0,False,True,True,0.5
-FAQ276,I found batteries while cleaning my desk. Should they go in the recycling bin?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.6117264032363892,2.0,False,True,True,0.5
-FAQ279,I have an item that the local programme does not recycle. Where should it be sorted?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.6752346158027649,4.0,False,False,True,0.25
-FAQ285,Where should I keep batteries while waiting to take them to a collection point?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.5250415802001953,3.0,False,True,True,0.3333333333333333
-FAQ286,What is a simple routine for sorting waste after meals?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.5614312291145325,3.0,False,True,True,0.3333333333333333
-FAQ287,How do I check whether my local service accepts mixed recyclables?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.4959598779678345,4.0,False,False,True,0.25
-FAQ290,How should I sort an item when I am unsure which category it belongs to?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.43205755949020386,2.0,False,True,True,0.5
-FAQ291,How do I sort my rubbish?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.5207005739212036,3.0,False,True,True,0.3333333333333333
-FAQ294,Where do food scraps go?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.5194441676139832,2.0,False,True,True,0.5
-FAQ296,Do batteries go in the normal bin?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.4896206855773926,2.0,False,True,True,0.5
-FAQ299,Where does non-recyclable rubbish go?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.6561679840087891,2.0,False,True,True,0.5
-FAQ346,How do I know it's ready?,COMPOSTING_GUIDANCE,07_Composting_Knowledge.txt,01_Reduce_Waste_Reduction_Knowledge.txt,0.30782756209373474,2.0,False,True,True,0.5
-FAQ378,A business wants to keep materials in use instead of throwing them away. What concept is this?,ENVIRONMENTAL_FAQ,08_Environmental_Awareness_Knowledge.txt,02_Reuse_Knowledge.txt,0.6292996406555176,,False,False,False,0.0
-FAQ381,What everyday actions support environmental protection beyond recycling?,ENVIRONMENTAL_FAQ,08_Environmental_Awareness_Knowledge.txt,03_Recycle_Knowledge.txt,0.6708735227584839,2.0,False,True,True,0.5
-FAQ390,Where should people report suspected pollution or illegal dumping in their area?,ENVIRONMENTAL_FAQ,08_Environmental_Awareness_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.5766851305961609,2.0,False,True,True,0.5
+FAQ001,How can I reduce household waste?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.6783287525177002,2.0,False,True,True,0.5
+FAQ002,What can I do to reduce plastic waste at home?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.6110640168190002,,False,False,False,0.0
+FAQ006,How can I reduce the amount of rubbish I produce?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.6352914571762085,2.0,False,True,True,0.5
+FAQ009,What are simple ways to reduce water use at home?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.6269699335098267,4.0,False,False,True,0.25
+FAQ011,How do I make less rubbish in my daily life?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.46481332182884216,2.0,False,True,True,0.5
+FAQ012,What are some ways to produce less waste?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6615320444107056,2.0,False,True,True,0.5
+FAQ013,How can I cut down on the trash from my household?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.6343917846679688,,False,False,False,0.0
+FAQ014,What can I do to use fewer throwaway items?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,02_Reuse_Knowledge.txt,0.5352537631988525,2.0,False,True,True,0.5
+FAQ018,How can I minimise the waste I create every day?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.546090841293335,5.0,False,False,True,0.2
+FAQ019,How do I avoid using so many disposable things?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,02_Reuse_Knowledge.txt,0.6570456027984619,2.0,False,True,True,0.5
+FAQ022,I often throw away vegetables that I forget in the fridge. How can I prevent this?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.4133652448654175,,False,False,False,0.0
+FAQ028,I want to organise a low-waste birthday party. Where should I start?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.385212779045105,,False,False,False,0.0
+FAQ029,My household uses bottled water every day. How can we reduce the bottles?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.5306686758995056,5.0,False,False,True,0.2
+FAQ033,What reusable items can replace common disposable products?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,02_Reuse_Knowledge.txt,0.6810084581375122,,False,False,False,0.0
+FAQ035,What should I bring when shopping to avoid single-use bags?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,02_Reuse_Knowledge.txt,0.6638249158859253,2.0,False,True,True,0.5
+FAQ039,How can I reduce water use without affecting hygiene?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.6429151296615601,4.0,False,False,True,0.25
+FAQ040,What should I do before throwing away food that may still be usable?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5253915786743164,4.0,False,False,True,0.25
+FAQ041,Tips to cut down on plastic?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,03_Recycle_Knowledge.txt,0.41285741329193115,4.0,False,False,True,0.25
+FAQ044,Any easy low-waste habits?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5948073863983154,5.0,False,False,True,0.2
+FAQ046,Help me buy only what I need.,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,02_Reuse_Knowledge.txt,0.35479986667633057,4.0,False,False,True,0.25
+FAQ049,How can my family make less rubbish?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.41236114501953125,3.0,False,True,True,0.3333333333333333
+FAQ050,Quick tips for reducing waste?,REDUCE,01_Reduce_Waste_Reduction_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6557862758636475,5.0,False,False,True,0.2
+FAQ051,What does reuse mean in the 3R principle?,REUSE,02_Reuse_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.618811845779419,3.0,False,True,True,0.3333333333333333
+FAQ052,How can I reuse glass jars at home?,REUSE,02_Reuse_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.628315806388855,3.0,False,True,True,0.3333333333333333
+FAQ056,How can I reuse cardboard boxes?,REUSE,02_Reuse_Knowledge.txt,03_Recycle_Knowledge.txt,0.6429169178009033,3.0,False,True,True,0.3333333333333333
+FAQ063,How do I find a second life for an empty jar?,REUSE,02_Reuse_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.36536386609077454,5.0,False,False,True,0.2
+FAQ071,I have several clean jars at home. What could I use them for?,REUSE,02_Reuse_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.42126595973968506,,False,False,False,0.0
+FAQ074,I have cardboard boxes after moving house. How can I use them again?,REUSE,02_Reuse_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5230317115783691,3.0,False,True,True,0.3333333333333333
+FAQ080,I have leftover fabric from sewing. What can I make or use it for?,REUSE,02_Reuse_Knowledge.txt,05_Material_Identification_Knowledge.txt,0.5568695664405823,4.0,False,False,True,0.25
+FAQ082,How do I clean jars before reusing them for storage?,REUSE,02_Reuse_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.48999351263046265,3.0,False,True,True,0.3333333333333333
+FAQ086,What should I do to protect my personal data before giving away a device?,REUSE,02_Reuse_Knowledge.txt,03_Recycle_Knowledge.txt,0.5925679802894592,3.0,False,True,True,0.3333333333333333
+FAQ090,When is an item unsuitable for reuse and better handled another way?,REUSE,02_Reuse_Knowledge.txt,03_Recycle_Knowledge.txt,0.7609153985977173,2.0,False,True,True,0.5
+FAQ099,What can I do with spare containers?,REUSE,02_Reuse_Knowledge.txt,03_Recycle_Knowledge.txt,0.5352098345756531,2.0,False,True,True,0.5
+FAQ102,How should I prepare paper for recycling?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.7077372074127197,2.0,False,True,True,0.5
+FAQ107,Can food-contaminated packaging be recycled?,RECYCLE,03_Recycle_Knowledge.txt,02_Reuse_Knowledge.txt,0.6604908108711243,2.0,False,True,True,0.5
+FAQ111,Are empty drink bottles accepted for recycling?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5894265174865723,3.0,False,True,True,0.3333333333333333
+FAQ113,Is corrugated cardboard suitable for material recovery?,RECYCLE,03_Recycle_Knowledge.txt,05_Material_Identification_Knowledge.txt,0.5404787063598633,2.0,False,True,True,0.5
+FAQ116,Does a plastic resin code mean my council will collect it?,RECYCLE,03_Recycle_Knowledge.txt,05_Material_Identification_Knowledge.txt,0.6264064311981201,2.0,False,True,True,0.5
+FAQ122,My paper is wet from a spill. Should I include it with clean paper?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5010724663734436,4.0,False,False,True,0.25
+FAQ125,I finished a canned drink. What should I do with the empty aluminium can?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5763202905654907,2.0,False,True,True,0.5
+FAQ131,How clean should bottles and containers be before recycling?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6461443901062012,4.0,False,False,True,0.25
+FAQ133,How can I prepare aluminium cans for recycling?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6715216636657715,2.0,False,True,True,0.5
+FAQ134,What should I remove from paper before recycling it?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6650691628456116,2.0,False,True,True,0.5
+FAQ135,How do I check whether a plastic type is accepted locally?,RECYCLE,03_Recycle_Knowledge.txt,05_Material_Identification_Knowledge.txt,0.5397862195968628,,False,False,False,0.0
+FAQ138,How can I avoid contaminating a recycling bin with food residue?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.66204833984375,2.0,False,True,True,0.5
+FAQ141,Can this bottle be recycled?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.48620355129241943,2.0,False,True,True,0.5
+FAQ142,Paper recycling—how do I prepare it?,RECYCLE,03_Recycle_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.7089134454727173,2.0,False,True,True,0.5
+FAQ153,Can I throw electronic waste into a normal rubbish bin?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,03_Recycle_Knowledge.txt,0.7040423154830933,2.0,False,True,True,0.5
+FAQ157,What should I do with bulky household waste?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.7988495230674744,2.0,False,True,True,0.5
+FAQ159,How should I dispose of broken glass?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,03_Recycle_Knowledge.txt,0.6431902050971985,,False,False,False,0.0
+FAQ164,What is the correct way to get rid of paint that remains in a tin?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,02_Reuse_Knowledge.txt,0.32562291622161865,2.0,False,True,True,0.5
+FAQ167,How can large unwanted household items be collected?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.666245698928833,2.0,False,True,True,0.5
+FAQ169,How can I throw away shattered glass without causing injuries?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,03_Recycle_Knowledge.txt,0.5722411870956421,,False,False,False,0.0
+FAQ170,What options are available for disposing of garden cuttings?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5144540071487427,2.0,False,True,True,0.5
+FAQ171,I found several used batteries in a drawer. Where should I take them?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,03_Recycle_Knowledge.txt,0.5583470463752747,2.0,False,True,True,0.5
+FAQ173,My old computer no longer works. Can it go with ordinary rubbish?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,02_Reuse_Knowledge.txt,0.3638133704662323,2.0,False,True,True,0.5
+FAQ177,My sofa is too large for the normal rubbish bin. What can I arrange?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5977005362510681,2.0,False,True,True,0.5
+FAQ179,A drinking glass shattered on the floor. How should I dispose of the pieces?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,03_Recycle_Knowledge.txt,0.5563881993293762,,False,False,False,0.0
+FAQ180,I cut branches in my garden but do not have a compost bin. What can I do?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,07_Composting_Knowledge.txt,0.5778807997703552,4.0,False,False,True,0.25
+FAQ183,How can I find an authorised e-waste collection or take-back option?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6510530710220337,2.0,False,True,True,0.5
+FAQ184,How should leftover paint be stored while waiting for collection advice?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.4036206305027008,,False,False,False,0.0
+FAQ187,How do I arrange collection of bulky household items?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6047499179840088,2.0,False,True,True,0.5
+FAQ189,How can I package broken glass to reduce the risk of injury?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,03_Recycle_Knowledge.txt,0.6362248659133911,,False,False,False,0.0
+FAQ191,Where do old batteries go?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,03_Recycle_Knowledge.txt,0.45361417531967163,2.0,False,True,True,0.5
+FAQ193,Can electronics go in normal trash?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,05_Material_Identification_Knowledge.txt,0.6168714761734009,2.0,False,True,True,0.5
+FAQ197,How do I dispose of an old sofa?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,02_Reuse_Knowledge.txt,0.5158206224441528,2.0,False,True,True,0.5
+FAQ199,What's the safest way to bin broken glass?,WASTE_DISPOSAL,04_Waste_Disposal_Knowledge.txt,03_Recycle_Knowledge.txt,0.6715089082717896,,False,False,False,0.0
+FAQ204,What does the recycling number on a plastic item indicate?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,03_Recycle_Knowledge.txt,0.7299807071685791,2.0,False,True,True,0.5
+FAQ208,What material is a drink carton made from?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,03_Recycle_Knowledge.txt,0.6779788732528687,2.0,False,True,True,0.5
+FAQ212,What distinguishes PET from high-density polyethylene?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,03_Recycle_Knowledge.txt,0.5590033531188965,2.0,False,True,True,0.5
+FAQ216,Can a clear container be plastic rather than glass?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,03_Recycle_Knowledge.txt,0.5158640146255493,2.0,False,True,True,0.5
+FAQ218,Are beverage cartons made from just one material?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,03_Recycle_Knowledge.txt,0.7205884456634521,2.0,False,True,True,0.5
+FAQ219,How can I verify a product's biodegradable claim?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,08_Environmental_Awareness_Knowledge.txt,0.48803645372390747,2.0,False,True,True,0.5
+FAQ220,Does knowing the material automatically tell me where to recycle it?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,03_Recycle_Knowledge.txt,0.5846025943756104,5.0,False,False,True,0.2
+FAQ226,The inside of my drink carton looks shiny. Could it contain several materials?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,03_Recycle_Knowledge.txt,0.5878095626831055,2.0,False,True,True,0.5
+FAQ240,How do I distinguish material identification from local recycling acceptance?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,03_Recycle_Knowledge.txt,0.7639997005462646,2.0,False,True,True,0.5
+FAQ248,What are drink cartons made from?,MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,03_Recycle_Knowledge.txt,0.674933671951294,2.0,False,True,True,0.5
+FAQ250,"If I identify it, can I recycle it?",MATERIAL_IDENTIFICATION,05_Material_Identification_Knowledge.txt,02_Reuse_Knowledge.txt,0.5557193160057068,2.0,False,True,True,0.5
+FAQ254,Where should I put food scraps when sorting waste?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.6035199165344238,2.0,False,True,True,0.5
+FAQ259,Where should I put items that cannot be recycled?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.6904496550559998,4.0,False,False,True,0.25
+FAQ261,What is the correct way to sort rubbish at home?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.6051425933837891,5.0,False,False,True,0.2
+FAQ265,How should I sort containers so food residue does not contaminate recyclables?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.6286971569061279,2.0,False,True,True,0.5
+FAQ266,Should used batteries be placed with ordinary recyclable materials?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.5930812358856201,5.0,False,False,True,0.2
+FAQ270,Do all recycling services require materials to be sorted separately?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.6858766078948975,4.0,False,False,True,0.25
+FAQ271,"I have paper, plastic bottles and food scraps after lunch. How should I sort them?",WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.6079108119010925,3.0,False,True,True,0.3333333333333333
+FAQ275,My bottles still contain liquid. What should I do before sorting them?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.4234452545642853,5.0,False,False,True,0.2
+FAQ276,I found batteries while cleaning my desk. Should they go in the recycling bin?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.5776442289352417,5.0,False,False,True,0.2
+FAQ279,I have an item that the local programme does not recycle. Where should it be sorted?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.6396346092224121,4.0,False,False,True,0.25
+FAQ284,How can I prevent food waste from contaminating recyclable materials?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.6504019498825073,2.0,False,True,True,0.5
+FAQ285,Where should I keep batteries while waiting to take them to a collection point?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.5553216934204102,3.0,False,True,True,0.3333333333333333
+FAQ287,How do I check whether my local service accepts mixed recyclables?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.5106606483459473,4.0,False,False,True,0.25
+FAQ288,What should be kept out of ordinary recycling bins?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.7820640802383423,2.0,False,True,True,0.5
+FAQ290,How should I sort an item when I am unsure which category it belongs to?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.41940760612487793,2.0,False,True,True,0.5
+FAQ291,How do I sort my rubbish?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.5726737976074219,3.0,False,True,True,0.3333333333333333
+FAQ294,Where do food scraps go?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.5770601034164429,2.0,False,True,True,0.5
+FAQ296,Do batteries go in the normal bin?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.5007634162902832,3.0,False,True,True,0.3333333333333333
+FAQ297,How do I sort cans and bottles?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.5017549991607666,3.0,False,True,True,0.3333333333333333
+FAQ299,Where does non-recyclable rubbish go?,WASTE_SEPARATION,06_Waste_Separation_Knowledge.txt,03_Recycle_Knowledge.txt,0.6523098349571228,3.0,False,True,True,0.3333333333333333
+FAQ302,What food scraps can I put in a home compost bin?,COMPOSTING_GUIDANCE,07_Composting_Knowledge.txt,03_Recycle_Knowledge.txt,0.6612042188644409,2.0,False,True,True,0.5
+FAQ312,Which kitchen leftovers are suitable for composting?,COMPOSTING_GUIDANCE,07_Composting_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.593932032585144,2.0,False,True,True,0.5
+FAQ317,Are animal-based food leftovers suitable for a basic compost heap?,COMPOSTING_GUIDANCE,07_Composting_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.6274020671844482,2.0,False,True,True,0.5
+FAQ321,I have vegetable peels and fruit scraps every day. Can I compost them?,COMPOSTING_GUIDANCE,07_Composting_Knowledge.txt,03_Recycle_Knowledge.txt,0.5607173442840576,2.0,False,True,True,0.5
+FAQ328,I collected many dry leaves after sweeping. Can they go into my compost?,COMPOSTING_GUIDANCE,07_Composting_Knowledge.txt,03_Recycle_Knowledge.txt,0.5038777589797974,2.0,False,True,True,0.5
+FAQ346,How do I know it's ready?,COMPOSTING_GUIDANCE,07_Composting_Knowledge.txt,01_Reduce_Waste_Reduction_Knowledge.txt,0.2932989001274109,2.0,False,True,True,0.5
+FAQ366,What does responsible consumption involve?,ENVIRONMENTAL_FAQ,08_Environmental_Awareness_Knowledge.txt,01_Reduce_Waste_Reduction_Knowledge.txt,0.5218263864517212,4.0,False,False,True,0.25
+FAQ378,A business wants to keep materials in use instead of throwing them away. What concept is this?,ENVIRONMENTAL_FAQ,08_Environmental_Awareness_Knowledge.txt,06_Waste_Separation_Knowledge.txt,0.5826734304428101,,False,False,False,0.0
+FAQ390,Where should people report suspected pollution or illegal dumping in their area?,ENVIRONMENTAL_FAQ,08_Environmental_Awareness_Knowledge.txt,04_Waste_Disposal_Knowledge.txt,0.5482074022293091,2.0,False,True,True,0.5

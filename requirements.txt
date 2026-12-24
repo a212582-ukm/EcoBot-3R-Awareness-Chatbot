@@ -1,0 +1,12 @@
+
+faiss-cpu
+groq
+ipykernel
+joblib
+matplotlib
+numpy
+pandas
+python-dotenv
+scikit-learn
+seaborn
+sentence-transformers
