@@ -23,6 +23,12 @@ with csv_path.open(encoding="utf-8-sig", newline="") as file:
         raise ValueError(f"Missing centre CSV columns: {sorted(missing_fields)}")
     centres = list(reader)
 
+# The DOE_157 address and postcode identify Kuala Selangor.
+# Correct the imported row even when using an older copy of the CSV.
+for centre in centres:
+    if centre["Centre_ID"] == "DOE_157" and centre["Postcode"].strip() == "45000":
+        centre.update(State="Selangor", City_District="Kuala Selangor")
+
 print(f"Loaded {len(centres):,} location records.")
 
 import re
@@ -204,6 +210,28 @@ QUIZ_REQUEST = re.compile(
     r"^(?:3r quiz|quiz|quiz me|(?:please )?(?:start|play|give me|take)(?: (?:a|the))? (?:3r )?quiz)[.!?]*$",
     re.I,
 )
+QUIZ_PRACTICE_REQUEST = re.compile(
+    r"^(?:(?:can|could|would) you )?(?:please )?"
+    r"(?:(?:i (?:want|would like) to )?(?:test|challenge|check) my (?:knowledge|understanding)|"
+    r"test me|challenge me|quiz me|ask me|"
+    r"(?:ask|give) me (?:a |some |\d+ )?(?:practice )?questions?|"
+    r"(?:i want to|let me|let's) (?:practice|practise))"
+    r"(?:\s+(?:on|about)\s+(?P<topic>.+?))?[.!?]*$",
+    re.I,
+)
+QUIZ_TOPIC_ALIASES = {
+    "compost": "Composting",
+    "recycling": "Recycle",
+    "reusing": "Reuse",
+    "reducing waste": "Reduce",
+}
+THREE_R_TOPICS = {"reduce", "reuse", "recycle"}
+CENTRE_LOCATION_FOLLOWUP = re.compile(
+    r"^(?:(?:how|what) about\s+|(?:yes\s+)?(?:but\s+)?where\s+)?"
+    r"(?:in|near|around)\s+(?P<location>[\w][\w ,.'’/-]{0,79}?)[.!?]*$",
+    re.I,
+)
+CENTRE_SAME_ITEM = re.compile(r"^same(?:\s+la(?:h)?)?\s+(?P<item>[\w -]+)[.!?]*$", re.I)
 CENTRE_REQUEST = re.compile(
     r"\b(?:where\s+(?:can|could|should|do|is|are|to)\b.*\b(?:recycle|dispose|drop\s*off|cent(?:re|er)s?)\b"
     r"|(?:find|nearest|nearby|closest|looking for|location of)\b.*\b(?:cent(?:re|er)s?|drop[- ]off\s+(?:points?|sites?))\b"
@@ -229,12 +257,20 @@ class EcoBotChat:
         self.quiz_count = quiz_count
         self.quiz = None
         self.pending = None
+        self.centre_context = None
 
     def search_centres(self, entities):
+        self.centre_context = dict(entities)
         result = lookup_centres(entities, self.records)
         missing = LOOKUP_REPLY_FIELDS.get(result["status"])
         self.pending = (entities, missing) if missing else None
-        return dict(result, route="centres", answer=result["message"])
+        answer = result["message"]
+        if result["status"] == "found":
+            location = entities["LOCATION"]
+            item = entities.get("ITEM") or entities.get("WASTE_TYPE")
+            detail = f" for {item}" if item else ""
+            answer = f"Here are matching drop-off locations in {location}{detail}. Check accepted items and hours before visiting."
+        return dict(result, route="centres", answer=answer)
 
     def reply(self, message):
         message = message.strip()
@@ -248,12 +284,25 @@ class EcoBotChat:
                 self.quiz = None
             return {"route": "quiz", "answer": answer}
 
-        if command == "cancel" and self.pending is not None:
+        if command == "cancel" and self.centre_context is not None:
             self.pending = None
+            self.centre_context = None
             return {"route": "centres", "answer": "Centre search cancelled."}
 
-        is_quiz = bool(QUIZ_REQUEST.fullmatch(message))
+        practice_request = QUIZ_PRACTICE_REQUEST.fullmatch(message)
+        is_quiz = bool(QUIZ_REQUEST.fullmatch(message) or practice_request)
         is_centre = bool(CENTRE_REQUEST.search(message))
+
+        if self.centre_context and not (is_quiz or is_centre):
+            location_followup = CENTRE_LOCATION_FOLLOWUP.fullmatch(message)
+            same_item = CENTRE_SAME_ITEM.fullmatch(message)
+            if location_followup:
+                location = location_followup.group("location")
+                return self.search_centres(dict(self.centre_context, LOCATION=location.title()))
+            if same_item and self.centre_context.get("ITEM"):
+                item = normalise(same_item.group("item"))
+                if f" {item} " in f" {normalise(self.centre_context['ITEM'])} ":
+                    return self.search_centres(self.centre_context)
 
         if self.pending and not (is_quiz or is_centre):
             previous, field = self.pending
@@ -271,14 +320,28 @@ class EcoBotChat:
         predicted = str(self.classifier.predict([message])[0])
         if is_quiz or (not is_centre and predicted == "3R_QUIZ" and re.search(r"\bquiz\b", command)):
             self.pending = None
-            self.quiz = QuizSession(self.bank, count=self.quiz_count)
+            self.centre_context = None
+            topic = practice_request.group("topic") if practice_request else None
+            questions = self.bank
+            if topic:
+                topic_key = normalise(topic)
+                category = normalise(QUIZ_TOPIC_ALIASES.get(topic_key, topic_key))
+                categories = THREE_R_TOPICS if topic_key in {"3r", "3rs", "the 3rs", "the 3r", "3 r"} else {category}
+                questions = [row for row in self.bank if normalise(row["category"]) in categories]
+                if not questions:
+                    topics = ", ".join(sorted({row["category"] for row in self.bank}))
+                    return {"route": "quiz", "answer":
+                            f"I have practice questions on {topics}. Try 'test me on composting'."}
+            self.quiz = QuizSession(questions, count=min(self.quiz_count, len(questions)))
             return {"route": "quiz", "intent": predicted, "answer": self.quiz.prompt()}
 
         if is_centre or predicted == "FIND_RECYCLING_CENTRE":
             return dict(self.search_centres(self.entity_extractor(message)), intent=predicted)
 
         self.pending = None
-        return dict(self.answer_question(message), route="rag", intent=predicted)
+        query = ("What do reduce, reuse and recycle mean in the 3Rs?"
+                 if normalise(message) in {"3r", "3rs", "3 r"} else message)
+        return dict(self.answer_question(query), route="rag", intent=predicted)
 
 def format_reply(reply):
     lines = [reply["answer"]]
@@ -569,7 +632,10 @@ def load_live_components(api_key):
     10. If the user asks something outside EcoBot's supported domain, politely
         explain the scope of the chatbot.
 
-    Keep the answer concise but sufficiently informative.
+    Answer directly in plain language. Use short paragraphs or a list for steps.
+    Use Markdown and avoid HTML. Put citations beside the claims they support.
+    Do not invent an interactive activity or promise to remember information.
+    Ask a short clarification only when it changes the answer.
     """
 
     print("EcoBot system instruction defined.")
@@ -759,25 +825,92 @@ def format_for_app(reply):
 
 
 import os
-import streamlit as st
+from urllib.parse import urlencode
 
-st.set_page_config(page_title="EcoBot", page_icon="♻️")
-st.title("EcoBot")
-st.write("Ask about recycling, find a recycling centre, or type **Start quiz**.")
-st.caption("Try: Where can I recycle an old laptop in Bangi?")
+import streamlit as st
+from dotenv import load_dotenv
+
+st.set_page_config(page_title="EcoBot", page_icon="♻️", layout="wide")
+st.markdown("""
+<style>
+.stApp { background: #f2f8ef; color: #153726; }
+[data-testid="stHeader"], [data-testid="stBottom"],
+[data-testid="stBottomBlockContainer"] { background: #f2f8ef !important; }
+[data-testid="stBottom"] > div { background: #f2f8ef !important; }
+a.ecobot-jump {
+    position: fixed; right: clamp(.75rem, 3vw, 2.25rem); bottom: 8rem; z-index: 50;
+    display: grid; place-items: center; width: 2.75rem; height: 2.75rem;
+    border-radius: 50%; background: #215b3e; color: white !important;
+    text-decoration: none; font-size: 1.35rem; box-shadow: 0 2px 8px #16392633;
+}
+a.ecobot-jump:focus-visible { outline: 3px solid #437d53; outline-offset: 3px; }
+#ecobot-latest { scroll-margin-bottom: 1rem; }
+.stApp .stMarkdown, .stApp .stHeading { color: #153726; }
+[data-testid="stMainBlockContainer"], [data-testid="stBottomBlockContainer"] {
+    width: 100%; max-width: 66rem; margin-inline: auto;
+}
+[data-testid="stChatMessage"] { background: #e8f5e6; border: 1px solid #bfdcc2;
+    width: 100%; border-radius: 1rem; margin-bottom: .65rem; }
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]),
+[data-testid="stChatMessage"][aria-label="Chat message from assistant"] {
+    background: #d9efdc; border-color: #afd3b6;
+}
+[data-testid="stChatMessageContent"] { min-width: 0; overflow-wrap: anywhere; }
+[data-testid="stChatInput"] textarea { color: #153726; background: #ffffff; }
+.ecobot-hero { padding: 1.5rem; border-radius: 1.25rem; margin-bottom: 1rem;
+    background: linear-gradient(120deg, #143f2b, #276447); color: #fff; }
+.ecobot-hero h1 { color: #fff; padding: 0; }
+.ecobot-hero p { margin: .45rem 0 0; color: #eff9ef; }
+.ecobot-icons { float: right; font-size: 1.35rem; letter-spacing: .25rem; }
+</style>
+<section class="ecobot-hero">
+    <span class="ecobot-icons" aria-hidden="true">🌱 ♻️</span>
+    <h1>EcoBot</h1>
+    <p>Ask about recycling, find a centre, or say <strong>Test me</strong>.</p>
+</section>
+""", unsafe_allow_html=True)
+
+load_dotenv(dotenv_path=(Path(__file__).resolve().parent / ".env"))
+api_key = os.getenv("GROQ_API_KEY", "").strip()
+if not api_key:
+    st.info("Add GROQ_API_KEY to the .env file beside app.py, then restart Streamlit.")
+    st.stop()
+
 
 @st.cache_resource
 def cached_components(_api_key, model_name):
     return load_live_components(_api_key)
 
-from dotenv import load_dotenv
 
-load_dotenv(dotenv_path=Path(__file__).resolve().with_name(".env"))
+def maps_url(centre):
+    # Search for a named listing using the address to disambiguate branches.
+    address = centre.get("Address")
+    locality = ", ".join(filter(None, (centre.get("City_District"), centre.get("State"))))
+    query = ", ".join(filter(None, (centre.get("Centre_Name"), address or locality)))
+    return "https://www.google.com/maps/search/?" + urlencode({"api": 1, "query": query})
 
-api_key = os.getenv("GROQ_API_KEY", "").strip()
-if not api_key:
-    st.info("Set GROQ_API_KEY in the terminal, then restart Streamlit.")
-    st.stop()
+
+def render_answer(reply):
+    listings = reply.get("centres", [])
+    if not listings:
+        st.markdown(format_for_app(reply).replace("\n", "  \n"))
+        return
+
+    st.markdown(reply["answer"])
+    st.caption(f"Showing {len(listings)} of {reply['total_matches']} matching listings")
+    for centre in listings:
+        with st.container(border=True):
+            st.markdown(f"**{centre['Centre_Name']}**")
+            for field, label in (
+                ("Waste_Type", "Waste accepted"),
+                ("Address", "Address"),
+                ("Operating_Hours", "Opening hours"),
+                ("Phone", "Phone"),
+            ):
+                if centre.get(field):
+                    st.markdown(f"***{label}*** · {centre[field]}")
+            st.link_button("Open in Google Maps", maps_url(centre))
+
 
 if "ecobot_chat" not in st.session_state:
     try:
@@ -796,19 +929,37 @@ if st.sidebar.button("New chat"):
     del st.session_state.history
     st.rerun()
 
-for role, content in st.session_state.history:
-    with st.chat_message(role):
-        st.text(content)
+if not st.session_state.history:
+    st.caption("Try asking “Where can I recycle an old laptop in Kuala Terengganu?”")
 
-if question := st.chat_input("Type your message"):
+for role, content in st.session_state.history:
+    with st.chat_message(role, avatar="🌿" if role == "assistant" else None):
+        st.markdown("***EcoBot***" if role == "assistant" else "***You***")
+        if isinstance(content, dict):
+            render_answer(content)
+        else:
+            st.text(content)
+
+if question := st.chat_input("Ask EcoBot…"):
     st.session_state.history.append(("user", question))
     with st.chat_message("user"):
+        st.markdown("***You***")
         st.text(question)
-    with st.chat_message("assistant"):
+    with st.chat_message("assistant", avatar="🌿"):
+        st.markdown("***EcoBot***")
         try:
             with st.spinner("EcoBot is responding…"):
-                answer = format_for_app(st.session_state.ecobot_chat.reply(question))
+                answer = st.session_state.ecobot_chat.reply(question)
+            render_answer(answer)
         except Exception as exc:
             answer = f"EcoBot could not complete that request ({type(exc).__name__}). Please try again."
-        st.text(answer)
+            st.text(answer)
     st.session_state.history.append(("assistant", answer))
+
+if st.session_state.history:
+    st.markdown(
+        '<div id="ecobot-latest" tabindex="-1"></div>'
+        '<a class="ecobot-jump" href="#ecobot-latest" aria-label="Jump to latest message" '
+        'title="Jump to latest message">↓</a>',
+        unsafe_allow_html=True,
+    )
